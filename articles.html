@@ -1,0 +1,808 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>المقالات والأخبار — أنس الدغيم</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- كود ظهور الصورة عند مشاركة الرابط -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="أنس الدغيم — الشاعر السوري">
+<meta property="og:description" content="صوتٌ من دمشق، وقصيدةٌ عمودية تجمع أصالة التراث بحيوية الواقع. الموقع الرسمي للشاعر.">
+<!-- ضع هنا الرابط الكامل لموقعك على جيت هاب -->
+<meta property="og:url" content="https://USERNAME.github.io/REPO/">
+<!-- ضع هنا رابط الصورة الكامل -->
+<meta property="og:image" content="https://USERNAME.github.io/REPO/poet.webp">
+
+<!-- كود يوتيوب وتويتر (اختياري بس مفيد) -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="أنس الدغيم — الشاعر السوري">
+<meta name="twitter:description" content="صوتٌ من دمشق، وقصيدةٌ عمودية تجمع أصالة التراث بحيوية الواقع.">
+<meta name="twitter:image" content="https://USERNAME.github.io/REPO/poet.webp">
+    <style>
+        /* ===== الهوية البصرية ===== */
+      :root {
+        --charcoal: #0a0a0a;
+        --charcoal-soft: #151515;
+        --ivory: #fcfaf5;
+        --gold: #d4af37;
+        --gold-light: #f3e5ab;
+        --gold-dark: #997a00;
+        --text-muted: #888;
+        --font-display: "Amiri", serif;
+        --font-ui: "Cairo", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: var(--font-ui);
+        background-color: var(--ivory);
+        color: var(--charcoal);
+        line-height: 1.9;
+        overflow-x: hidden;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      .poetic {
+        font-family: var(--font-display);
+        font-weight: 700;
+      }
+
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--charcoal);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gold);
+        border-radius: 4px;
+      }
+
+      /* ===== القائمة العلوية ===== */
+      .navbar {
+        background-color: rgba(10, 10, 10, 0.95) !important;
+        backdrop-filter: blur(15px);
+        border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        padding: 1rem 0;
+      }
+      .navbar-brand {
+        font-family: var(--font-display);
+        font-size: 2rem;
+        color: var(--gold) !important;
+      }
+      .nav-link {
+        color: var(--ivory) !important;
+        font-weight: 600;
+        margin: 0 10px;
+        position: relative;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 0;
+        height: 2px;
+        background: var(--gold);
+        transition: width 0.3s ease;
+      }
+      .nav-link:hover::after,
+      .nav-link.active::after {
+        width: 100%;
+      }
+      .nav-link:hover,
+      .nav-link.active {
+        color: var(--gold-light) !important;
+      }
+
+      /* ===== ترويسة الصفحة ===== */
+      .page-header {
+        background:
+          linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)),
+          url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80")
+            center/cover fixed;
+        padding: 9rem 0 5rem;
+        text-align: center;
+        color: var(--ivory);
+        border-bottom: 3px solid var(--gold);
+        position: relative;
+      }
+      .page-header h1 {
+        font-size: 4.5rem;
+        margin-bottom: 1rem;
+        color: var(--gold-light);
+        text-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+      }
+      .page-header p {
+        color: var(--ivory);
+        font-size: 1.3rem;
+        letter-spacing: 2px;
+      }
+
+
+      /* شريط إعلاني علوي */
+      .top-bar {
+        background: linear-gradient(
+          90deg,
+          var(--gold-dark),
+          var(--gold),
+          var(--gold-dark)
+        );
+        color: var(--charcoal);
+        text-align: center;
+        padding: 0.5rem;
+        font-size: 0.9rem;
+        font-weight: 700;
+        position: relative;
+        z-index: 10000;
+      }
+
+      /* شريط التمرير */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--charcoal);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gold);
+        border-radius: 5px;
+        border: 2px solid var(--charcoal);
+      }
+
+      /* القائمة العلوية */
+      .navbar {
+        background-color: rgba(10, 10, 10, 0.85) !important;
+        backdrop-filter: blur(15px);
+        border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        padding: 1.2rem 0;
+        transition: all 0.4s ease;
+        /* top: 36px; */
+      }
+      .navbar.scrolled {
+        padding: 0.6rem 0;
+        background-color: rgba(10, 10, 10, 0.98) !important;
+        top: 0;
+      }
+      .navbar-brand {
+        font-family: var(--font-display);
+        font-size: 2.2rem;
+        color: var(--gold) !important;
+        letter-spacing: 1px;
+        text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+      }
+      .nav-link {
+        color: var(--ivory) !important;
+        font-weight: 600;
+        margin: 0 12px;
+        position: relative;
+        font-size: 1.05rem;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold),
+          transparent
+        );
+        transition: width 0.4s ease;
+      }
+      .nav-link:hover::after {
+        width: 100%;
+      }
+      .nav-link:hover {
+        color: var(--gold-light) !important;
+      }
+      /* ===== ترويسة الصفحة ===== */
+      .page-header {
+        background:
+          linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)),
+          url("https://images.unsplash.com/photo-1504711434969-e33886168f5c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80")
+            center/cover fixed;
+        padding: 9rem 0 5rem;
+        text-align: center;
+        color: var(--ivory);
+        border-bottom: 3px solid var(--gold);
+      }
+      .page-header h1 {
+        font-size: 4rem;
+        margin-bottom: 1rem;
+        color: var(--gold-light);
+      }
+      .page-header p {
+        color: var(--ivory);
+        font-size: 1.2rem;
+      }
+
+      /* ===== أزرار الفلترة ===== */
+      .filter-tabs {
+        text-align: center;
+        margin-bottom: 4rem;
+        margin-top: -2rem;
+        position: relative;
+        z-index: 10;
+      }
+      .filter-tab {
+        background: #fff;
+        border: 2px solid #eee;
+        color: var(--charcoal);
+        padding: 0.6rem 2rem;
+        border-radius: 50px;
+        font-weight: 700;
+        font-family: var(--font-ui);
+        margin: 0 0.5rem;
+        transition: all 0.3s ease;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      }
+      .filter-tab:hover,
+      .filter-tab.active {
+        background: var(--charcoal);
+        border-color: var(--gold);
+        color: var(--gold);
+        transform: translateY(-3px);
+      }
+
+      /* ===== بطاقات المقالات ===== */
+      .article-card {
+        background: #fff;
+        border-radius: 15px;
+        overflow: hidden;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        transition: all 0.4s ease;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+      }
+      .article-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        border-color: var(--gold);
+      }
+      .article-img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        transition: transform 0.5s ease;
+      }
+      .article-card:hover .article-img {
+        transform: scale(1.05);
+      }
+      .article-body {
+        padding: 2rem;
+        flex-grow: 1;
+        display: flex;
+        flex-direction: column;
+      }
+      .article-date {
+        color: var(--gold-dark);
+        font-size: 0.85rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        display: inline-block;
+      }
+      .article-title {
+        font-size: 1.5rem;
+        color: var(--charcoal);
+        margin-bottom: 1rem;
+        line-height: 1.4;
+      }
+      .article-excerpt {
+        color: #666;
+        font-size: 1rem;
+        margin-bottom: 1.5rem;
+        flex-grow: 1;
+      }
+      .btn-read-article {
+        color: var(--gold);
+        font-weight: 700;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: gap 0.3s ease;
+        margin-top: auto;
+      }
+      .btn-read-article:hover {
+        gap: 15px;
+        color: var(--gold-dark);
+      }
+      /* ===== الفوتر الملكي ===== */
+      .royal-footer {
+        background: #050505;
+        color: #a0a0a0;
+        padding: 5rem 0 2rem;
+        border-top: 3px solid var(--gold);
+        position: relative;
+        overflow: hidden;
+        font-family: var(--font-ui);
+      }
+      .royal-footer::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80%;
+        height: 100%;
+        background: radial-gradient(
+          ellipse at top,
+          rgba(212, 175, 55, 0.05) 0%,
+          transparent 60%
+        );
+        pointer-events: none;
+      }
+      .footer-brand {
+        font-family: var(--font-display);
+        font-size: 2.5rem;
+        color: var(--gold);
+        margin-bottom: 0.5rem;
+        text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+      }
+      .footer-quote {
+        font-family: var(--font-display);
+        font-size: 1.2rem;
+        color: var(--ivory);
+        font-style: italic;
+        margin-bottom: 1.5rem;
+      }
+      .footer-desc {
+        font-size: 0.95rem;
+        line-height: 1.9;
+        color: #999;
+      }
+      .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background: rgba(212, 175, 55, 0.05);
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        color: var(--gold);
+        font-size: 1.2rem;
+        margin-left: 10px;
+        transition: all 0.4s ease;
+      }
+      .social-links a:hover {
+        background: var(--gold);
+        color: var(--charcoal);
+        transform: translateY(-5px) rotate(10deg);
+        box-shadow: 0 10px 20px rgba(212, 175, 55, 0.4);
+      }
+      .footer-heading {
+        font-family: var(--font-ui);
+        color: var(--gold);
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        position: relative;
+        padding-bottom: 0.5rem;
+      }
+      .footer-heading::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 30px;
+        height: 2px;
+        background: var(--gold);
+      }
+      .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .footer-links li {
+        margin-bottom: 0.8rem;
+      }
+      .footer-links a {
+        color: #999;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        font-size: 0.95rem;
+      }
+      .footer-links a:hover {
+        color: var(--gold);
+        padding-right: 5px;
+      }
+      .newsletter-form .form-control {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        color: #fff;
+        padding: 0.8rem 1rem;
+        border-radius: 50px 0 0 50px;
+        font-family: var(--font-ui);
+      }
+      .newsletter-form .form-control:focus {
+        box-shadow: none;
+        border-color: var(--gold);
+        background: rgba(255, 255, 255, 0.05);
+      }
+      .btn-gold-footer {
+        background: var(--gold);
+        color: var(--charcoal);
+        border-radius: 0 50px 50px 0;
+        padding: 0 1.5rem;
+        transition: all 0.3s ease;
+      }
+      .btn-gold-footer:hover {
+        background: var(--gold-light);
+        color: var(--charcoal);
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        color: #666;
+        font-size: 0.85rem;
+      }
+
+      /* زر العودة للأعلى */
+      .back-to-top {
+        position: fixed;
+        bottom: 30px;
+        left: 30px;
+        width: 50px;
+        height: 50px;
+        background: var(--gold);
+        color: var(--charcoal);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        z-index: 999;
+        box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+      }
+      .back-to-top.show {
+        opacity: 1;
+        visibility: visible;
+      }
+      .back-to-top:hover {
+        background: var(--gold-dark);
+        transform: translateY(-5px);
+        color: #fff;
+      }
+
+      /* حركات الدخول */
+      .fade-up {
+        opacity: 0;
+        transform: translateY(40px);
+        transition:
+          opacity 0.8s ease,
+          transform 0.8s ease;
+      }
+      .fade-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- القائمة العلوية -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">أنس الدغيم</a>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <i class="fas fa-bars text-white"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="boigraphy.html">السيرة الذاتية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="poems.html">الأرشيف الشعري</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="collections.html">الدواوين</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="media.html">المرئيات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="articles.html">المقالات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="contact.html">تواصل</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ترويسة الصفحة -->
+    <header class="page-header">
+      <div class="container">
+        <h1 class="fade-up">المقالات والأخبار</h1>
+        <p class="fade-up">آخر المستجدات والنشاطات الأدبية للشاعر</p>
+      </div>
+    </header>
+
+    <!-- أزرار الفلترة -->
+    <div class="container">
+      <div class="filter-tabs fade-up">
+        <button class="filter-tab active" data-filter="all">الكل</button>
+        <button class="filter-tab" data-filter="news">أخبار وفعاليات</button>
+        <button class="filter-tab" data-filter="article">مقالات وحوارات</button>
+      </div>
+    </div>
+
+    <!-- شبكة المقالات -->
+    <section class="pb-5">
+      <div class="container">
+        <div class="row g-4" id="articlesGrid">
+          <!-- سيتم حقن المقالات هنا -->
+        </div>
+      </div>
+    </section>
+
+    <!-- التذييل -->
+    <!-- التذييل الاحترافي -->
+    <footer class="royal-footer">
+      <div class="container">
+        <div class="row g-5 pb-5">
+          <div class="col-lg-4">
+            <h3 class="footer-brand">أنس الدغيم</h3>
+            <p class="footer-quote">«القصيدة موقفٌ وضميرٌ ورسالة»</p>
+            <p class="footer-desc">
+              موقع أدبي رقمي يضم سيرة وأعمال الشاعر السوري أنس الدغيم، من دواوين
+              وقصائد ومرئيات، ليكون مرجعاً لمحبي الكلمة الأصيلة.
+            </p>
+            <div class="social-links mt-4">
+              <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="إنستغرام"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="تيليجرام"
+                ><i class="fab fa-telegram-plane"></i
+              ></a>
+              <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="فيسبوك"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <h5 class="footer-heading">الموقع</h5>
+            <ul class="footer-links">
+              <li><a href="index.html">الرئيسية</a></li>
+              <li><a href="biography.html">السيرة الذاتية</a></li>
+              <li><a href="poems.html">الأرشيف الشعري</a></li>
+              <li><a href="collections.html">الدواوين</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <h5 class="footer-heading">اكتشف</h5>
+            <ul class="footer-links">
+              <li><a href="media.html">المرئيات والصوتيات</a></li>
+              <li><a href="articles.html">المقالات والأخبار</a></li>
+              <li><a href="contact.html">تواصل مع الشاعر</a></li>
+              <li><a href="#">سياسة الخصوصية</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5 class="footer-heading">النشرة الأدبية</h5>
+            <p class="footer-desc">
+              اشترك لتصلك القصائد الجديدة والأمسيات أولاً بأول.
+            </p>
+            <form
+              class="newsletter-form d-flex"
+              style="
+                border: 1px solid rgba(212, 175, 55, 0.3);
+                border-radius: 50px;
+                overflow: hidden;
+              "
+            >
+              <input
+                type="email"
+                class="form-control"
+                placeholder="بريدك الإلكتروني"
+                required
+                style="
+                  border: none;
+                  border-radius: 0;
+                  box-shadow: none;
+                  background: transparent;
+                "
+              />
+              <button
+                class="btn btn-gold-footer"
+                type="submit"
+                style="border-radius: 0"
+              >
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom text-center pt-4">
+          <p class="mb-0">
+            © 2026 موقع الشاعر أنس الدغيم — جميع الحقوق محفوظة. صُمم بشغفٍ
+            للكلمة.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      // بيانات المقالات والأخبار (نموذجية)
+      const articlesData = [
+        {
+          id: 1,
+          title: "توقيع ديوان 'من خارج النص'",
+          date: "15 أكتوبر 2026",
+          category: "news",
+          type: "خبر",
+          image:
+            "https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          excerpt:
+            "شهد معرض دمشق الدولي للكتاب حفل توقيع أحدث إصدارات الشاعر، وسط حضور جماهيري كبير من محبي الشعر والأدب.",
+        },
+        {
+          id: 2,
+          title: "أمسية شعرية في دار الأوبرا",
+          date: "2 سبتمبر 2026",
+          category: "news",
+          type: "فعالية",
+          image:
+            "https://images.unsplash.com/photo-1516280440614-37939bbacd81?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          excerpt:
+            "أحيا الشاعر أمسية شعرية مميزة على خشبة مسرح دار الأوبرا بدمشق، حيث ألقى مجموعة من قصائده الجديدة.",
+        },
+        {
+          id: 3,
+          title: "حوار مع مجلة الثقافة",
+          date: "20 أغسطس 2026",
+          category: "article",
+          type: "حوار",
+          image:
+            "data:image/jpeg;base64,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",
+          excerpt:
+            "تحدث الشاعر في حوار خاص عن تجربته مع القصيدة العمودية، وعن علاقة الشعر بالواقع السوري وتحديات المرحلة.",
+        },
+        {
+          id: 4,
+          title: "مقال: قصيدتي والمنفى",
+          date: "10 يوليو 2026",
+          category: "article",
+          type: "مقال",
+          image:
+            "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          excerpt:
+            "نص أدبي بقلم الشاعر يتحدث فيه عن رحلة ديوان 'المنفى'، وكيف تشكلت قصائده بين وجع الغربة وحلم العودة.",
+        },
+        {
+          id: 5,
+          title: "مشاركة في مهرجان الشعر العربي",
+          date: "5 يونيو 2026",
+          category: "news",
+          type: "خبر",
+          image:
+            "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          excerpt:
+            "شارك الشاعر في فعاليات مهرجان الشعر العربي، حيث قدم قراءة شعرية نالت استحسان الحضور والنقاد.",
+        },
+        {
+          id: 6,
+          title: "مقال: عن القصيدة والموقف",
+          date: "1 مايو 2026",
+          category: "article",
+          type: "مقال",
+          image:
+            "https://images.unsplash.com/photo-1481627834876-b7833e8f5570?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+          excerpt:
+            "يتناول الشاعر في هذا المقال فكرة أن القصيدة ليست مجرد كلمات، بل هي موقف وضمير ورسالة تتجاوز حدود الزمن.",
+        },
+      ];
+
+      const grid = document.getElementById("articlesGrid");
+      const filterBtns = document.querySelectorAll(".filter-tab");
+
+      function renderArticles(filter = "all") {
+        grid.innerHTML = "";
+
+        let filtered =
+          filter === "all"
+            ? articlesData
+            : articlesData.filter((a) => a.category === filter);
+
+        let html = "";
+        filtered.forEach((article) => {
+          html += `
+          <div class="col-md-6 col-lg-4 fade-up">
+            <div class="article-card">
+              <div style="overflow: hidden;">
+                <img src="${article.image}" alt="${article.title}" class="article-img">
+              </div>
+              <div class="article-body">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="article-date"><i class="far fa-calendar-alt me-1"></i> ${article.date}</span>
+                  <span class="badge" style="background: rgba(212, 175, 55, 0.1); color: var(--gold-dark); font-weight: 700;">${article.type}</span>
+                </div>
+                <h3 class="article-title">${article.title}</h3>
+                <p class="article-excerpt">${article.excerpt}</p>
+                <a href="#" class="btn-read-article">اقرأ المزيد <i class="fas fa-arrow-left"></i></a>
+              </div>
+            </div>
+          </div>
+        `;
+        });
+        grid.innerHTML = html;
+
+        setTimeout(() => {
+          document
+            .querySelectorAll("#articlesGrid .fade-up")
+            .forEach((el) => el.classList.add("visible"));
+        }, 50);
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderArticles(btn.getAttribute("data-filter"));
+        });
+      });
+
+      document.addEventListener("DOMContentLoaded", () => {
+        renderArticles();
+
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 },
+        );
+
+        document
+          .querySelectorAll(".fade-up")
+          .forEach((el) => observer.observe(el));
+      });
+    </script>
+  </body>
+</html>

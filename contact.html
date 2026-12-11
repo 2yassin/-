@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تواصل معنا — أنس الدغيم</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- كود ظهور الصورة عند مشاركة الرابط -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="أنس الدغيم — الشاعر السوري">
+<meta property="og:description" content="صوتٌ من دمشق، وقصيدةٌ عمودية تجمع أصالة التراث بحيوية الواقع. الموقع الرسمي للشاعر.">
+<!-- ضع هنا الرابط الكامل لموقعك على جيت هاب -->
+<meta property="og:url" content="https://USERNAME.github.io/REPO/">
+<!-- ضع هنا رابط الصورة الكامل -->
+<meta property="og:image" content="https://USERNAME.github.io/REPO/poet.webp">
+
+<!-- كود يوتيوب وتويتر (اختياري بس مفيد) -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="أنس الدغيم — الشاعر السوري">
+<meta name="twitter:description" content="صوتٌ من دمشق، وقصيدةٌ عمودية تجمع أصالة التراث بحيوية الواقع.">
+<meta name="twitter:image" content="https://USERNAME.github.io/REPO/poet.webp">
+    <style>
+        /* ===== الهوية البصرية ===== */
+      :root {
+        --charcoal: #0a0a0a;
+        --charcoal-soft: #151515;
+        --ivory: #fcfaf5;
+        --gold: #d4af37;
+        --gold-light: #f3e5ab;
+        --gold-dark: #997a00;
+        --text-muted: #888;
+        --font-display: "Amiri", serif;
+        --font-ui: "Cairo", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: var(--font-ui);
+        background-color: var(--ivory);
+        color: var(--charcoal);
+        line-height: 1.9;
+        overflow-x: hidden;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      .poetic {
+        font-family: var(--font-display);
+        font-weight: 700;
+      }
+
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--charcoal);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gold);
+        border-radius: 4px;
+      }
+
+      /* ===== القائمة العلوية ===== */
+      .navbar {
+        background-color: rgba(10, 10, 10, 0.95) !important;
+        backdrop-filter: blur(15px);
+        border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        padding: 1rem 0;
+      }
+      .navbar-brand {
+        font-family: var(--font-display);
+        font-size: 2rem;
+        color: var(--gold) !important;
+      }
+      .nav-link {
+        color: var(--ivory) !important;
+        font-weight: 600;
+        margin: 0 10px;
+        position: relative;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 0;
+        height: 2px;
+        background: var(--gold);
+        transition: width 0.3s ease;
+      }
+      .nav-link:hover::after,
+      .nav-link.active::after {
+        width: 100%;
+      }
+      .nav-link:hover,
+      .nav-link.active {
+        color: var(--gold-light) !important;
+      }
+
+      /* ===== ترويسة الصفحة ===== */
+      .page-header {
+        background:
+          linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)),
+          url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80")
+            center/cover fixed;
+        padding: 9rem 0 5rem;
+        text-align: center;
+        color: var(--ivory);
+        border-bottom: 3px solid var(--gold);
+        position: relative;
+      }
+      .page-header h1 {
+        font-size: 4.5rem;
+        margin-bottom: 1rem;
+        color: var(--gold-light);
+        text-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+      }
+      .page-header p {
+        color: var(--ivory);
+        font-size: 1.3rem;
+        letter-spacing: 2px;
+      }
+
+
+      /* شريط إعلاني علوي */
+      .top-bar {
+        background: linear-gradient(
+          90deg,
+          var(--gold-dark),
+          var(--gold),
+          var(--gold-dark)
+        );
+        color: var(--charcoal);
+        text-align: center;
+        padding: 0.5rem;
+        font-size: 0.9rem;
+        font-weight: 700;
+        position: relative;
+        z-index: 10000;
+      }
+
+      /* شريط التمرير */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--charcoal);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gold);
+        border-radius: 5px;
+        border: 2px solid var(--charcoal);
+      }
+
+      /* القائمة العلوية */
+      .navbar {
+        background-color: rgba(10, 10, 10, 0.85) !important;
+        backdrop-filter: blur(15px);
+        border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        padding: 1.2rem 0;
+        transition: all 0.4s ease;
+        /* top: 36px; */
+      }
+      .navbar.scrolled {
+        padding: 0.6rem 0;
+        background-color: rgba(10, 10, 10, 0.98) !important;
+        top: 0;
+      }
+      .navbar-brand {
+        font-family: var(--font-display);
+        font-size: 2.2rem;
+        color: var(--gold) !important;
+        letter-spacing: 1px;
+        text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+      }
+      .nav-link {
+        color: var(--ivory) !important;
+        font-weight: 600;
+        margin: 0 12px;
+        position: relative;
+        font-size: 1.05rem;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold),
+          transparent
+        );
+        transition: width 0.4s ease;
+      }
+      .nav-link:hover::after {
+        width: 100%;
+      }
+      .nav-link:hover {
+        color: var(--gold-light) !important;
+      }
+      /* ===== ترويسة الصفحة ===== */
+      .page-header {
+        background:
+          linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)),
+          url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80")
+            center/cover;
+        padding: 8rem 0 5rem;
+        text-align: center;
+        color: var(--ivory);
+        border-bottom: 3px solid var(--gold);
+      }
+      .page-header h1 {
+        font-size: 4rem;
+        margin-bottom: 1rem;
+      }
+      .page-header p {
+        color: var(--gold-light);
+        font-size: 1.2rem;
+      }
+
+      /* ===== قسم التواصل ===== */
+      .contact-section {
+        padding: 5rem 0;
+        background: var(--ivory);
+      }
+
+      /* البطاقات الجانبية */
+      .contact-info-card {
+        background: #fff;
+        border-radius: 15px;
+        padding: 2rem;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        transition: all 0.3s ease;
+        height: 100%;
+        border-bottom: 3px solid transparent;
+      }
+      .contact-info-card:hover {
+        transform: translateY(-10px);
+        border-bottom-color: var(--gold);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+      .contact-info-card .icon-box {
+        width: 70px;
+        height: 70px;
+        background: rgba(212, 175, 55, 0.1);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1.5rem;
+        font-size: 1.8rem;
+        color: var(--gold);
+        transition: all 0.3s ease;
+      }
+      .contact-info-card:hover .icon-box {
+        background: var(--gold);
+        color: var(--charcoal);
+      }
+      .contact-info-card h4 {
+        font-size: 1.3rem;
+        margin-bottom: 0.5rem;
+        color: var(--charcoal);
+      }
+      .contact-info-card p {
+        color: #666;
+        font-size: 1rem;
+        margin: 0;
+      }
+
+      /* نموذج المراسلة */
+      .contact-form-wrapper {
+        background: #fff;
+        border-radius: 20px;
+        padding: 3rem;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.08);
+        border-top: 5px solid var(--gold);
+      }
+      .contact-form-wrapper h3 {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+        color: var(--charcoal);
+      }
+
+      .form-control {
+        background: var(--ivory);
+        border: 2px solid #eee;
+        padding: 1rem 1.2rem;
+        border-radius: 10px;
+        font-family: var(--font-ui);
+        margin-bottom: 1.5rem;
+        transition: all 0.3s ease;
+        font-size: 1rem;
+      }
+      .form-control:focus {
+        border-color: var(--gold);
+        box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.15);
+        background: #fff;
+        outline: none;
+      }
+      .form-label {
+        font-weight: 700;
+        color: var(--charcoal);
+        margin-bottom: 0.5rem;
+        display: block;
+      }
+
+      .btn-gold {
+        background: linear-gradient(
+          135deg,
+          var(--gold) 0%,
+          var(--gold-dark) 100%
+        );
+        color: var(--charcoal);
+        font-weight: 700;
+        padding: 1rem 3rem;
+        border-radius: 50px;
+        border: none;
+        font-size: 1.1rem;
+        transition: all 0.4s ease;
+        box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+        width: 100%;
+      }
+      .btn-gold:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+        color: var(--charcoal);
+      }
+
+      /* قسم السوشيال ميديا */
+      .social-section {
+        padding: 6rem 0;
+        background: var(--charcoal);
+        color: var(--ivory);
+        text-align: center;
+      }
+      .social-section h2 {
+        font-size: 2.5rem;
+        margin-bottom: 3rem;
+      }
+      .social-section h2 span {
+        color: var(--gold);
+      }
+      .social-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        background: var(--charcoal-soft);
+        border: 1px solid rgba(212, 175, 55, 0.3);
+        color: var(--gold);
+        font-size: 1.5rem;
+        margin: 0 10px;
+        text-decoration: none;
+        transition: all 0.3s ease;
+      }
+      .social-link:hover {
+        background: var(--gold);
+        color: var(--charcoal);
+        transform: translateY(-10px) rotate(10deg);
+        box-shadow: 0 15px 30px rgba(212, 175, 55, 0.4);
+      }
+
+      /* ===== الفوتر الملكي ===== */
+      .royal-footer {
+        background: #050505;
+        color: #a0a0a0;
+        padding: 5rem 0 2rem;
+        border-top: 3px solid var(--gold);
+        position: relative;
+        overflow: hidden;
+        font-family: var(--font-ui);
+      }
+      .royal-footer::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80%;
+        height: 100%;
+        background: radial-gradient(
+          ellipse at top,
+          rgba(212, 175, 55, 0.05) 0%,
+          transparent 60%
+        );
+        pointer-events: none;
+      }
+      .footer-brand {
+        font-family: var(--font-display);
+        font-size: 2.5rem;
+        color: var(--gold);
+        margin-bottom: 0.5rem;
+        text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+      }
+      .footer-quote {
+        font-family: var(--font-display);
+        font-size: 1.2rem;
+        color: var(--ivory);
+        font-style: italic;
+        margin-bottom: 1.5rem;
+      }
+      .footer-desc {
+        font-size: 0.95rem;
+        line-height: 1.9;
+        color: #999;
+      }
+      .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background: rgba(212, 175, 55, 0.05);
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        color: var(--gold);
+        font-size: 1.2rem;
+        margin-left: 10px;
+        transition: all 0.4s ease;
+      }
+      .social-links a:hover {
+        background: var(--gold);
+        color: var(--charcoal);
+        transform: translateY(-5px) rotate(10deg);
+        box-shadow: 0 10px 20px rgba(212, 175, 55, 0.4);
+      }
+      .footer-heading {
+        font-family: var(--font-ui);
+        color: var(--gold);
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        position: relative;
+        padding-bottom: 0.5rem;
+      }
+      .footer-heading::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 30px;
+        height: 2px;
+        background: var(--gold);
+      }
+      .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .footer-links li {
+        margin-bottom: 0.8rem;
+      }
+      .footer-links a {
+        color: #999;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        font-size: 0.95rem;
+      }
+      .footer-links a:hover {
+        color: var(--gold);
+        padding-right: 5px;
+      }
+      .newsletter-form .form-control {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        color: #fff;
+        padding: 0.8rem 1rem;
+        border-radius: 50px 0 0 50px;
+        font-family: var(--font-ui);
+      }
+      .newsletter-form .form-control:focus {
+        box-shadow: none;
+        border-color: var(--gold);
+        background: rgba(255, 255, 255, 0.05);
+      }
+      .btn-gold-footer {
+        background: var(--gold);
+        color: var(--charcoal);
+        border-radius: 0 50px 50px 0;
+        padding: 0 1.5rem;
+        transition: all 0.3s ease;
+      }
+      .btn-gold-footer:hover {
+        background: var(--gold-light);
+        color: var(--charcoal);
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        color: #666;
+        font-size: 0.85rem;
+      }
+
+      /* زر العودة للأعلى */
+      .back-to-top {
+        position: fixed;
+        bottom: 30px;
+        left: 30px;
+        width: 50px;
+        height: 50px;
+        background: var(--gold);
+        color: var(--charcoal);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        z-index: 999;
+        box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+      }
+      .back-to-top.show {
+        opacity: 1;
+        visibility: visible;
+      }
+      .back-to-top:hover {
+        background: var(--gold-dark);
+        transform: translateY(-5px);
+        color: #fff;
+      }
+
+      /* حركات الدخول */
+      .fade-up {
+        opacity: 0;
+        transform: translateY(40px);
+        transition:
+          opacity 0.8s ease,
+          transform 0.8s ease;
+      }
+      .fade-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- القائمة العلوية -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">أنس الدغيم</a>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <i class="fas fa-bars text-white"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">الرئيسية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="boigraphy.html">السيرة الذاتية</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="poems.html">الأرشيف الشعري</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="collections.html">الدواوين</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="media.html">المرئيات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="articles.html">المقالات</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" href="contact.html">تواصل</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- ترويسة الصفحة -->
+    <header class="page-header">
+      <div class="container">
+        <h1 class="fade-up">تواصل معنا</h1>
+        <p class="fade-up">للاستفسارات الأدبية، الإعلامية، أو حفلات التوقيع</p>
+      </div>
+    </header>
+
+    <!-- قسم التواصل -->
+    <section class="contact-section">
+      <div class="container">
+        <div class="row g-5">
+          <!-- البطاقات الجانبية -->
+          <div class="col-lg-4">
+            <div class="d-flex flex-column gap-4">
+              <div class="contact-info-card fade-up">
+                <div class="icon-box"><i class="fas fa-envelope"></i></div>
+                <h4>البريد الإلكتروني</h4>
+                <p>info@anasaldogheim.com</p>
+              </div>
+              <div class="contact-info-card fade-up">
+                <div class="icon-box"><i class="fas fa-phone-alt"></i></div>
+                <h4>الهاتف</h4>
+                <p>+963 999 999 999</p>
+              </div>
+              <div class="contact-info-card fade-up">
+                <div class="icon-box">
+                  <i class="fas fa-map-marker-alt"></i>
+                </div>
+                <h4>العنوان</h4>
+                <p>دمشق، سوريا</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- نموذج المراسلة -->
+          <div class="col-lg-8 fade-up">
+            <div class="contact-form-wrapper">
+              <h3>أرسل رسالة</h3>
+              <form action="#" method="POST">
+                <div class="row">
+                  <div class="col-md-6">
+                    <label class="form-label">الاسم الكامل</label>
+                    <input
+                      type="text"
+                      class="form-control"
+                      placeholder="اكتب اسمك هنا..."
+                      required
+                    />
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label">البريد الإلكتروني</label>
+                    <input
+                      type="email"
+                      class="form-control"
+                      placeholder="example@email.com"
+                      required
+                    />
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">الموضوع</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    placeholder="ما هو موضوع رسالتك؟"
+                    required
+                  />
+                </div>
+                <div class="mb-4">
+                  <label class="form-label">الرسالة</label>
+                  <textarea
+                    class="form-control"
+                    rows="6"
+                    placeholder="اكتب تفاصيل رسالتك هنا..."
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit" class="btn-gold">
+                  <i class="fas fa-paper-plane me-2"></i> إرسال الرسالة
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم السوشيال ميديا -->
+    <section class="social-section">
+      <div class="container">
+        <h2 class="fade-up">تابع الشاعر على <span>منصات التواصل</span></h2>
+        <div class="mt-4 fade-up">
+          <a href="#" class="social-link" aria-label="تويتر"
+            ><i class="fab fa-twitter"></i
+          ></a>
+          <a href="#" class="social-link" aria-label="إنستغرام"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="#" class="social-link" aria-label="تيليجرام"
+            ><i class="fab fa-telegram-plane"></i
+          ></a>
+          <a href="#" class="social-link" aria-label="يوتيوب"
+            ><i class="fab fa-youtube"></i
+          ></a>
+          <a href="#" class="social-link" aria-label="فيسبوك"
+            ><i class="fab fa-facebook-f"></i
+          ></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="royal-footer">
+      <div class="container">
+        <div class="row g-5 pb-5">
+          <div class="col-lg-4">
+            <h3 class="footer-brand">أنس الدغيم</h3>
+            <p class="footer-quote">«القصيدة موقفٌ وضميرٌ ورسالة»</p>
+            <p class="footer-desc">
+              موقع أدبي رقمي يضم سيرة وأعمال الشاعر السوري أنس الدغيم، من دواوين
+              وقصائد ومرئيات، ليكون مرجعاً لمحبي الكلمة الأصيلة.
+            </p>
+            <div class="social-links mt-4">
+              <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="إنستغرام"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="تيليجرام"
+                ><i class="fab fa-telegram-plane"></i
+              ></a>
+              <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="فيسبوك"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <h5 class="footer-heading">الموقع</h5>
+            <ul class="footer-links">
+              <li><a href="index.html">الرئيسية</a></li>
+              <li><a href="biography.html">السيرة الذاتية</a></li>
+              <li><a href="poems.html">الأرشيف الشعري</a></li>
+              <li><a href="collections.html">الدواوين</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <h5 class="footer-heading">اكتشف</h5>
+            <ul class="footer-links">
+              <li><a href="media.html">المرئيات والصوتيات</a></li>
+              <li><a href="articles.html">المقالات والأخبار</a></li>
+              <li><a href="contact.html">تواصل مع الشاعر</a></li>
+              <li><a href="#">سياسة الخصوصية</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5 class="footer-heading">النشرة الأدبية</h5>
+            <p class="footer-desc">
+              اشترك لتصلك القصائد الجديدة والأمسيات أولاً بأول.
+            </p>
+            <form
+              class="newsletter-form d-flex"
+              style="
+                border: 1px solid rgba(212, 175, 55, 0.3);
+                border-radius: 50px;
+                overflow: hidden;
+              "
+            >
+              <input
+                type="email"
+                class="form-control"
+                placeholder="بريدك الإلكتروني"
+                required
+                style="
+                  border: none;
+                  border-radius: 0;
+                  box-shadow: none;
+                  background: transparent;
+                "
+              />
+              <button
+                class="btn btn-gold-footer"
+                type="submit"
+                style="border-radius: 0"
+              >
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom text-center pt-4">
+          <p class="mb-0">
+            © 2026 موقع الشاعر أنس الدغيم — جميع الحقوق محفوظة. صُمم بشغفٍ
+            للكلمة.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      // تفعيل حركات الظهور عند التمرير
+      document.addEventListener("DOMContentLoaded", () => {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1, rootMargin: "0px 0px -50px 0px" },
+        );
+
+        document
+          .querySelectorAll(".fade-up")
+          .forEach((el) => observer.observe(el));
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,1043 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>الأرشيف الشعري — أنس الدغيم</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- كود ظهور الصورة عند مشاركة الرابط -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="أنس الدغيم — الشاعر السوري">
+<meta property="og:description" content="صوتٌ من دمشق، وقصيدةٌ عمودية تجمع أصالة التراث بحيوية الواقع. الموقع الرسمي للشاعر.">
+<!-- ضع هنا الرابط الكامل لموقعك على جيت هاب -->
+<meta property="og:url" content="https://USERNAME.github.io/REPO/">
+<!-- ضع هنا رابط الصورة الكامل -->
+<meta property="og:image" content="https://USERNAME.github.io/REPO/poet.webp">
+
+<!-- كود يوتيوب وتويتر (اختياري بس مفيد) -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="أنس الدغيم — الشاعر السوري">
+<meta name="twitter:description" content="صوتٌ من دمشق، وقصيدةٌ عمودية تجمع أصالة التراث بحيوية الواقع.">
+<meta name="twitter:image" content="https://USERNAME.github.io/REPO/poet.webp">
+
+    <style>
+        /* ===== الهوية البصرية ===== */
+      :root {
+        --charcoal: #0a0a0a;
+        --charcoal-soft: #151515;
+        --ivory: #fcfaf5;
+        --gold: #d4af37;
+        --gold-light: #f3e5ab;
+        --gold-dark: #997a00;
+        --text-muted: #888;
+        --font-display: "Amiri", serif;
+        --font-ui: "Cairo", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: var(--font-ui);
+        background-color: var(--ivory);
+        color: var(--charcoal);
+        line-height: 1.9;
+        overflow-x: hidden;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      .poetic {
+        font-family: var(--font-display);
+        font-weight: 700;
+      }
+
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--charcoal);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gold);
+        border-radius: 4px;
+      }
+
+      /* ===== القائمة العلوية ===== */
+      .navbar {
+        background-color: rgba(10, 10, 10, 0.95) !important;
+        backdrop-filter: blur(15px);
+        border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        padding: 1rem 0;
+      }
+      .navbar-brand {
+        font-family: var(--font-display);
+        font-size: 2rem;
+        color: var(--gold) !important;
+      }
+      .nav-link {
+        color: var(--ivory) !important;
+        font-weight: 600;
+        margin: 0 10px;
+        position: relative;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 0;
+        height: 2px;
+        background: var(--gold);
+        transition: width 0.3s ease;
+      }
+      .nav-link:hover::after,
+      .nav-link.active::after {
+        width: 100%;
+      }
+      .nav-link:hover,
+      .nav-link.active {
+        color: var(--gold-light) !important;
+      }
+
+      /* ===== ترويسة الصفحة ===== */
+      .page-header {
+        background:
+          linear-gradient(rgba(10, 10, 10, 0.85), rgba(10, 10, 10, 0.95)),
+          url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80")
+            center/cover fixed;
+        padding: 9rem 0 5rem;
+        text-align: center;
+        color: var(--ivory);
+        border-bottom: 3px solid var(--gold);
+        position: relative;
+      }
+      .page-header h1 {
+        font-size: 4.5rem;
+        margin-bottom: 1rem;
+        color: var(--gold-light);
+        text-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+      }
+      .page-header p {
+        color: var(--ivory);
+        font-size: 1.3rem;
+        letter-spacing: 2px;
+      }
+
+
+      /* شريط إعلاني علوي */
+      .top-bar {
+        background: linear-gradient(
+          90deg,
+          var(--gold-dark),
+          var(--gold),
+          var(--gold-dark)
+        );
+        color: var(--charcoal);
+        text-align: center;
+        padding: 0.5rem;
+        font-size: 0.9rem;
+        font-weight: 700;
+        position: relative;
+        z-index: 10000;
+      }
+
+      /* شريط التمرير */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--charcoal);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--gold);
+        border-radius: 5px;
+        border: 2px solid var(--charcoal);
+      }
+
+      /* القائمة العلوية */
+      .navbar {
+        background-color: rgba(10, 10, 10, 0.85) !important;
+        backdrop-filter: blur(15px);
+        border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        padding: 1.2rem 0;
+        transition: all 0.4s ease;
+        /* top: 36px; */
+      }
+      .navbar.scrolled {
+        padding: 0.6rem 0;
+        background-color: rgba(10, 10, 10, 0.98) !important;
+        top: 0;
+      }
+      .navbar-brand {
+        font-family: var(--font-display);
+        font-size: 2.2rem;
+        color: var(--gold) !important;
+        letter-spacing: 1px;
+        text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+      }
+      .nav-link {
+        color: var(--ivory) !important;
+        font-weight: 600;
+        margin: 0 12px;
+        position: relative;
+        font-size: 1.05rem;
+      }
+      .nav-link::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 0;
+        height: 2px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          var(--gold),
+          transparent
+        );
+        transition: width 0.4s ease;
+      }
+      .nav-link:hover::after {
+        width: 100%;
+      }
+      .nav-link:hover {
+        color: var(--gold-light) !important;
+      }
+      /* ===== أدوات البحث والفلترة ===== */
+      .filter-section {
+        background: #fff;
+        padding: 2rem;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        margin-top: -3rem;
+        position: relative;
+        z-index: 10;
+        border: 1px solid rgba(212, 175, 55, 0.2);
+      }
+      .search-box {
+        position: relative;
+      }
+      .search-box input {
+        width: 100%;
+        padding: 1rem 3rem 1rem 1rem;
+        border: 2px solid #eee;
+        border-radius: 50px;
+        font-family: var(--font-ui);
+        transition: all 0.3s ease;
+      }
+      .search-box input:focus {
+        border-color: var(--gold);
+        outline: none;
+        box-shadow: 0 0 15px rgba(212, 175, 55, 0.2);
+      }
+      .search-box i {
+        position: absolute;
+        right: 1.2rem;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--gold);
+        font-size: 1.2rem;
+      }
+
+      .filter-btn {
+        background: transparent;
+        border: 2px solid #eee;
+        color: var(--charcoal);
+        padding: 0.5rem 1.2rem;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        margin: 0.2rem;
+        font-size: 0.9rem;
+      }
+      .filter-btn:hover,
+      .filter-btn.active {
+        background: var(--gold);
+        border-color: var(--gold);
+        color: var(--charcoal);
+      }
+
+      /* ===== بطاقات القصائد ===== */
+      .poem-card {
+        background: #fff;
+        border-radius: 15px;
+        padding: 2.5rem 2rem;
+        height: 100%;
+        border: 1px solid rgba(0, 0, 0, 0.05);
+        transition: all 0.4s ease;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.03);
+      }
+      .poem-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 5px;
+        height: 100%;
+        background: var(--gold);
+        transition: width 0.3s ease;
+      }
+      .poem-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+      }
+      .poem-card:hover::before {
+        width: 100%;
+        opacity: 0.05;
+      }
+
+      .poem-card .badge-cat {
+        background: rgba(212, 175, 55, 0.1);
+        color: var(--gold-dark);
+        padding: 0.3rem 1rem;
+        border-radius: 50px;
+        font-size: 0.85rem;
+        font-weight: 700;
+        display: inline-block;
+        margin-bottom: 1rem;
+      }
+      .poem-card .diwan-name {
+        font-size: 0.85rem;
+        color: var(--text-muted);
+        margin-bottom: 0.5rem;
+        display: block;
+      }
+      .poem-card h3 {
+        font-size: 1.8rem;
+        margin-bottom: 1rem;
+        color: var(--charcoal);
+      }
+      .poem-card p {
+        font-family: var(--font-display);
+        font-size: 1.2rem;
+        color: #555;
+        line-height: 2.1;
+        margin-bottom: 1.5rem;
+      }
+
+      .poem-card .btn-read {
+        color: var(--gold-dark);
+        font-weight: 700;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        transition: gap 0.3s ease;
+      }
+      .poem-card .btn-read:hover {
+        gap: 15px;
+        color: var(--gold);
+      }
+
+      /* ===== الفوتر الملكي ===== */
+      .royal-footer {
+        background: #050505;
+        color: #a0a0a0;
+        padding: 5rem 0 2rem;
+        border-top: 3px solid var(--gold);
+        position: relative;
+        overflow: hidden;
+        font-family: var(--font-ui);
+      }
+      .royal-footer::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 80%;
+        height: 100%;
+        background: radial-gradient(
+          ellipse at top,
+          rgba(212, 175, 55, 0.05) 0%,
+          transparent 60%
+        );
+        pointer-events: none;
+      }
+      .footer-brand {
+        font-family: var(--font-display);
+        font-size: 2.5rem;
+        color: var(--gold);
+        margin-bottom: 0.5rem;
+        text-shadow: 0 0 20px rgba(212, 175, 55, 0.3);
+      }
+      .footer-quote {
+        font-family: var(--font-display);
+        font-size: 1.2rem;
+        color: var(--ivory);
+        font-style: italic;
+        margin-bottom: 1.5rem;
+      }
+      .footer-desc {
+        font-size: 0.95rem;
+        line-height: 1.9;
+        color: #999;
+      }
+      .social-links a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background: rgba(212, 175, 55, 0.05);
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        color: var(--gold);
+        font-size: 1.2rem;
+        margin-left: 10px;
+        transition: all 0.4s ease;
+      }
+      .social-links a:hover {
+        background: var(--gold);
+        color: var(--charcoal);
+        transform: translateY(-5px) rotate(10deg);
+        box-shadow: 0 10px 20px rgba(212, 175, 55, 0.4);
+      }
+      .footer-heading {
+        font-family: var(--font-ui);
+        color: var(--gold);
+        font-size: 1.1rem;
+        font-weight: 700;
+        margin-bottom: 1.5rem;
+        position: relative;
+        padding-bottom: 0.5rem;
+      }
+      .footer-heading::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 30px;
+        height: 2px;
+        background: var(--gold);
+      }
+      .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+      .footer-links li {
+        margin-bottom: 0.8rem;
+      }
+      .footer-links a {
+        color: #999;
+        text-decoration: none;
+        transition: all 0.3s ease;
+        font-size: 0.95rem;
+      }
+      .footer-links a:hover {
+        color: var(--gold);
+        padding-right: 5px;
+      }
+      .newsletter-form .form-control {
+        background: rgba(255, 255, 255, 0.03);
+        border: 1px solid rgba(212, 175, 55, 0.2);
+        color: #fff;
+        padding: 0.8rem 1rem;
+        border-radius: 50px 0 0 50px;
+        font-family: var(--font-ui);
+      }
+      .newsletter-form .form-control:focus {
+        box-shadow: none;
+        border-color: var(--gold);
+        background: rgba(255, 255, 255, 0.05);
+      }
+      .btn-gold-footer {
+        background: var(--gold);
+        color: var(--charcoal);
+        border-radius: 0 50px 50px 0;
+        padding: 0 1.5rem;
+        transition: all 0.3s ease;
+      }
+      .btn-gold-footer:hover {
+        background: var(--gold-light);
+        color: var(--charcoal);
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.05);
+        color: #666;
+        font-size: 0.85rem;
+      }
+
+      /* زر العودة للأعلى */
+      .back-to-top {
+        position: fixed;
+        bottom: 30px;
+        left: 30px;
+        width: 50px;
+        height: 50px;
+        background: var(--gold);
+        color: var(--charcoal);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.2rem;
+        cursor: pointer;
+        opacity: 0;
+        visibility: hidden;
+        transition: all 0.3s ease;
+        z-index: 999;
+        box-shadow: 0 5px 15px rgba(212, 175, 55, 0.4);
+      }
+      .back-to-top.show {
+        opacity: 1;
+        visibility: visible;
+      }
+      .back-to-top:hover {
+        background: var(--gold-dark);
+        transform: translateY(-5px);
+        color: #fff;
+      }
+
+      /* حركات الدخول */
+      .fade-up {
+        opacity: 0;
+        transform: translateY(40px);
+        transition:
+          opacity 0.8s ease,
+          transform 0.8s ease;
+      }
+      .fade-up.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      
+    </style>
+  </head>
+  <body>
+   <!-- القائمة العلوية -->
+  <nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">أنس الدغيم</a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <i class="fas fa-bars text-white"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="boigraphy.html">السيرة الذاتية</a></li>
+          <li class="nav-item"><a class="nav-link active" href="poems.html">الأرشيف الشعري</a></li>
+          <li class="nav-item"><a class="nav-link" href="collections.html">الدواوين</a></li>
+          <li class="nav-item"><a class="nav-link" href="media.html">المرئيات</a></li>
+          <li class="nav-item"><a class="nav-link" href="articles.html">المقالات</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">تواصل</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+    <!-- ترويسة الصفحة -->
+    <header class="page-header">
+      <div class="container">
+        <h1 class="fade-up">الأرشيف الشعري</h1>
+        <p class="fade-up">تصفح جميع قصائد الشاعر أنس الدغيم</p>
+      </div>
+    </header>
+
+    <!-- أدوات البحث -->
+    <div class="container">
+      <div class="filter-section fade-up">
+        <div class="row g-3 align-items-center">
+          <div class="col-lg-4">
+            <div class="search-box">
+              <i class="fas fa-search"></i>
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="ابحث بالعنوان أو الكلمات..."
+              />
+            </div>
+          </div>
+          <div class="col-lg-5 text-center">
+            <button class="filter-btn active" data-filter="all">الكل</button>
+            <button class="filter-btn" data-filter="سوريا">الشأن السوري</button>
+            <button class="filter-btn" data-filter="فلسطين">
+              فلسطين والقدس
+            </button>
+            <button class="filter-btn" data-filter="وجدانيات">
+              مديح ووجدانيات
+            </button>
+          </div>
+          <div class="col-lg-3">
+            <select
+              id="sortSelect"
+              class="form-select"
+              style="
+                border-radius: 50px;
+                padding: 0.75rem;
+                border: 2px solid #eee;
+              "
+            >
+              <option value="default">ترتيب افتراضي</option>
+              <option value="az">أبجدياً (أ - ي)</option>
+              <option value="za">أبجدياً (ي - أ)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- شبكة القصائد -->
+    <section class="py-5">
+      <div class="container">
+        <!-- عداد النتائج -->
+        <div class="d-flex justify-content-between align-items-center mb-4">
+          <h5 class="mb-0 text-muted" id="resultsCount"></h5>
+        </div>
+
+        <div class="row g-4" id="poemsGrid">
+          <!-- سيتم حقن البطاقات هنا -->
+        </div>
+
+        <div id="noResults" class="text-center py-5 d-none">
+          <i class="fas fa-search text-muted mb-3" style="font-size: 3rem"></i>
+          <h3 class="text-muted">لا توجد قصائد تطابق بحثك</h3>
+          <p>جرب البحث بكلمات أخرى أو تغيير الفلتر.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- التذييل -->
+    <footer class="royal-footer">
+      <div class="container">
+        <div class="row g-5 pb-5">
+          <div class="col-lg-4">
+            <h3 class="footer-brand">أنس الدغيم</h3>
+            <p class="footer-quote">«القصيدة موقفٌ وضميرٌ ورسالة»</p>
+            <p class="footer-desc">
+              موقع أدبي رقمي يضم سيرة وأعمال الشاعر السوري أنس الدغيم، من دواوين
+              وقصائد ومرئيات، ليكون مرجعاً لمحبي الكلمة الأصيلة.
+            </p>
+            <div class="social-links mt-4">
+              <a href="#" aria-label="تويتر"><i class="fab fa-twitter"></i></a>
+              <a href="#" aria-label="إنستغرام"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="تيليجرام"
+                ><i class="fab fa-telegram-plane"></i
+              ></a>
+              <a href="#" aria-label="يوتيوب"><i class="fab fa-youtube"></i></a>
+              <a href="#" aria-label="فيسبوك"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <h5 class="footer-heading">الموقع</h5>
+            <ul class="footer-links">
+              <li><a href="index.html">الرئيسية</a></li>
+              <li><a href="biography.html">السيرة الذاتية</a></li>
+              <li><a href="poems.html">الأرشيف الشعري</a></li>
+              <li><a href="collections.html">الدواوين</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-4 col-6">
+            <h5 class="footer-heading">اكتشف</h5>
+            <ul class="footer-links">
+              <li><a href="media.html">المرئيات والصوتيات</a></li>
+              <li><a href="articles.html">المقالات والأخبار</a></li>
+              <li><a href="contact.html">تواصل مع الشاعر</a></li>
+              <li><a href="#">سياسة الخصوصية</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-4">
+            <h5 class="footer-heading">النشرة الأدبية</h5>
+            <p class="footer-desc">
+              اشترك لتصلك القصائد الجديدة والأمسيات أولاً بأول.
+            </p>
+            <form
+              class="newsletter-form d-flex"
+              style="
+                border: 1px solid rgba(212, 175, 55, 0.3);
+                border-radius: 50px;
+                overflow: hidden;
+              "
+            >
+              <input
+                type="email"
+                class="form-control"
+                placeholder="بريدك الإلكتروني"
+                required
+                style="
+                  border: none;
+                  border-radius: 0;
+                  box-shadow: none;
+                  background: transparent;
+                "
+              />
+              <button
+                class="btn btn-gold-footer"
+                type="submit"
+                style="border-radius: 0"
+              >
+                <i class="fas fa-paper-plane"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom text-center pt-4">
+          <p class="mb-0">
+            © 2026 موقع الشاعر أنس الدغيم — جميع الحقوق محفوظة. صُمم بشغفٍ
+            للكلمة.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      // ==========================================
+      // البيانات الحقيقية التي تم إدخالها (المطالع والعناوين)
+      // ==========================================
+      const poemsData = [
+        // --- الشأن السوري والثورة ---
+        {
+          id: 1,
+          title: "المنفى",
+          category: "سوريا",
+          diwan: "ديوان المنفى",
+          excerpt: "لستَ احتمالاً ولا نَسْياً ولستُ سُدى ...",
+          fullText: "...",
+        },
+        {
+          id: 2,
+          title: "الجوديّ",
+          category: "سوريا",
+          diwan: "ديوان الجودي",
+          excerpt: "لستَ احتمالاً ولا نَسْياً ولستُ سُدى",
+          fullText: "...",
+        },
+        {
+          id: 3,
+          title: "إبراهيم",
+          category: "سوريا",
+          diwan: "ديوان إبراهيم",
+          excerpt: "عندي من الماء ما في الأرض من حطب",
+          fullText: "...",
+        },
+        {
+          id: 4,
+          title: "النصر",
+          category: "سوريا",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة في الشأن السوري والتحرير",
+          fullText: "...",
+        },
+        {
+          id: 5,
+          title: "يا حمص",
+          category: "سوريا",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة في الشأن السوري والتحرير",
+          fullText: "...",
+        },
+        {
+          id: 6,
+          title: "يا شام",
+          category: "سوريا",
+          diwan: "أعمال متفرقة",
+          excerpt: "عدنا والديار تنادينا",
+          fullText: "...",
+        },
+        {
+          id: 7,
+          title: "سيقاتلون",
+          category: "سوريا",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة في الشأن السوري والتحرير",
+          fullText: "...",
+        },
+        {
+          id: 8,
+          title: "قاتل فما أحلاك حين تقاتل",
+          category: "سوريا",
+          diwan: "أعمال متفرقة",
+          excerpt: "قاتل فما أحلاك حين تقاتل",
+          fullText: "...",
+        },
+        {
+          id: 9,
+          title: "على وطن ما فارقته العلائق",
+          category: "سوريا",
+          diwan: "أعمال متفرقة",
+          excerpt: "على وطن ما فارقته العلائق",
+          fullText: "...",
+        },
+        {
+          id: 10,
+          title: "سيحفظ التاريخ أحاديث ثورتنا",
+          category: "سوريا",
+          diwan: "أعمال متفرقة",
+          excerpt: "سيحفظ التاريخ أحاديث ثورتنا",
+          fullText: "...",
+        },
+        {
+          id: 11,
+          title: "عمتم جلالاً أيها الشهداء",
+          category: "سوريا",
+          diwan: "أعمال متفرقة",
+          excerpt: "عمتم جلالاً أيها الشهداء",
+          fullText: "...",
+        },
+        {
+          id: 12,
+          title: "يا أمة مولد التاريخ مولدها",
+          category: "سوريا",
+          diwan: "أعمال متفرقة",
+          excerpt: "يا أمة مولد التاريخ مولدها",
+          fullText: "...",
+        },
+
+        // --- فلسطين والقدس وغزة ---
+        {
+          id: 13,
+          title: "للقدس",
+          category: "فلسطين",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة في القدس وفلسطين",
+          fullText: "...",
+        },
+        {
+          id: 14,
+          title: "بين الكاف والنون",
+          category: "فلسطين",
+          diwan: "أعمال متفرقة",
+          excerpt: "أنا الدمشقي حتى العظم قافيتي",
+          fullText: "...",
+        },
+        {
+          id: 15,
+          title: "دماً بدم",
+          category: "فلسطين",
+          diwan: "أعمال متفرقة",
+          excerpt: "فكل دم إذا الأقصى دعانا",
+          fullText: "...",
+        },
+        {
+          id: 16,
+          title: "من المسافة صفر",
+          category: "فلسطين",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة في غزة وفلسطين",
+          fullText: "...",
+        },
+        {
+          id: 17,
+          title: "سبع عجاف",
+          category: "فلسطين",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة في غزة وفلسطين",
+          fullText: "...",
+        },
+        {
+          id: 18,
+          title: "في رثاء الشهيد الساجد تيسير أبو طعيمة",
+          category: "فلسطين",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة رثاء للشهيد تيسير أبو طعيمة",
+          fullText: "...",
+        },
+
+        // --- المديح النبوي والوجدانيات ---
+        {
+          id: 19,
+          title: "الغار",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة في مدح النبي ﷺ",
+          fullText: "...",
+        },
+        {
+          id: 20,
+          title: "وشّيتها ذهباً",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "تُعرف أيضاً بأبيات آنست نارك",
+          fullText: "...",
+        },
+        {
+          id: 21,
+          title: "الحوراء",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة وجدانية",
+          fullText: "...",
+        },
+        {
+          id: 22,
+          title: "يا لسان الضاد",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة في اللغة العربية",
+          fullText: "...",
+        },
+        {
+          id: 23,
+          title: "ثمّ ماذا",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة وجدانية",
+          fullText: "...",
+        },
+        {
+          id: 24,
+          title: "ما قبل يأسك",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "في رثاء والده",
+          fullText: "...",
+        },
+        {
+          id: 25,
+          title: "متورط بالشعر حتى أخمصي",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "متورط بالشعر حتى أخمصي",
+          fullText: "...",
+        },
+        {
+          id: 26,
+          title: "ربما يود العابرون عبوري",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "ربما يود العابرون عبوري",
+          fullText: "...",
+        },
+        {
+          id: 27,
+          title: "كثير أنت والباقي قليل",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "كثير أنت والباقي قليل",
+          fullText: "...",
+        },
+        {
+          id: 28,
+          title: "خَلَف",
+          category: "وجدانيات",
+          diwan: "أعمال متفرقة",
+          excerpt: "قصيدة وجدانية",
+          fullText: "...",
+        },
+      ];
+
+      const grid = document.getElementById("poemsGrid");
+      const searchInput = document.getElementById("searchInput");
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const sortSelect = document.getElementById("sortSelect");
+      const noResults = document.getElementById("noResults");
+      const resultsCount = document.getElementById("resultsCount");
+
+      let currentFilter = "all";
+      let currentSearch = "";
+      let currentSort = "default";
+
+      // دالة رسم البطاقات
+      function renderPoems() {
+        let filtered = poemsData.filter((poem) => {
+          const matchesSearch =
+            poem.title.includes(currentSearch) ||
+            poem.excerpt.includes(currentSearch) ||
+            poem.diwan.includes(currentSearch);
+          const matchesFilter =
+            currentFilter === "all" || poem.category === currentFilter;
+          return matchesSearch && matchesFilter;
+        });
+
+        if (currentSort === "az") {
+          filtered.sort((a, b) => a.title.localeCompare(b.title, "ar"));
+        } else if (currentSort === "za") {
+          filtered.sort((a, b) => b.title.localeCompare(a.title, "ar"));
+        }
+
+        resultsCount.textContent = `عدد القصائد المعروضة: ${filtered.length}`;
+
+        if (filtered.length === 0) {
+          grid.innerHTML = "";
+          noResults.classList.remove("d-none");
+        } else {
+          noResults.classList.add("d-none");
+          let html = "";
+          filtered.forEach((poem) => {
+            html += `
+            <div class="col-md-6 col-lg-4">
+              <div class="poem-card fade-up">
+                <span class="badge-cat">${poem.category}</span>
+                <span class="diwan-name"><i class="fas fa-book me-1"></i> ${poem.diwan}</span>
+                <h3>${poem.title}</h3>
+                <p>${poem.excerpt}</p>
+                <a href="poem-details.html?id=${poem.id}" class="btn-read">اقرأ القصيدة <i class="fas fa-arrow-left"></i></a>
+              </div>
+            </div>
+          `;
+          });
+          grid.innerHTML = html;
+
+          // إعادة تفعيل حركات الظهور للبطاقات الجديدة
+          setTimeout(() => {
+            document
+              .querySelectorAll(".poem-card")
+              .forEach((el) => el.classList.add("visible"));
+          }, 50);
+        }
+      }
+
+      // الأحداث
+      searchInput.addEventListener("input", (e) => {
+        currentSearch = e.target.value.trim();
+        renderPoems();
+      });
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          currentFilter = btn.getAttribute("data-filter");
+          renderPoems();
+        });
+      });
+      sortSelect.addEventListener("change", (e) => {
+        currentSort = e.target.value;
+        renderPoems();
+      });
+
+      // التشغيل
+      document.addEventListener("DOMContentLoaded", () => {
+        renderPoems();
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 },
+        );
+        document
+          .querySelectorAll(".fade-up")
+          .forEach((el) => observer.observe(el));
+      });
+    </script>
+  </body>
+</html>
